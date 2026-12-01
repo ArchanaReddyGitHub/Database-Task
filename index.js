@@ -10,7 +10,7 @@ app.use(express.urlencoded({
     extended: true
 }));
 
-app.use('/content', contentrouter);
+app.use('/', contentrouter);
 
 app.get('/', (req, res) => {
     res.send("App is working");
